@@ -9,15 +9,17 @@
 
 ```
 space_ai_skills/
-├── CLAUDE.md                     # 本文件
-├── README.md                     # 项目说明
+├── SKILL.md                              # ⭐ skill 定义入口
+├── CLAUDE.md                             # 本文件
+├── README.md                             # 项目说明
 ├── .claude/skills/
-│   └── space-ai-research.md      # 天空AI市场调研 Skill
+│   └── space-ai-research.md              # 项目级入口（指向根 SKILL.md）
 ├── prompts/
-│   └── research-prompt.md        # 核心调研 Prompt 模板
+│   └── research-prompt.md                # 8 维度详细子问题 + 搜索词库
+├── templates/
+│   └── research_report_template.md       # 报告固定格式
 ├── reports/
-│   ├── round-1-report.md         # 第一轮调研报告
-│   └── round-2-report.md         # 第二轮调研报告
+│   ├── round-1-report.md … round-4-report.md
 └── .gitignore
 ```
 
@@ -26,9 +28,11 @@ space_ai_skills/
 本项目定义以下 Claude Code Skills：
 
 ### space-ai-research
-- **路径**: `.claude/skills/space-ai-research.md`
-- **触发条件**: 用户请求太空AI、轨道算力、卫星智能、太空数据中心等相关调研
-- **功能**: 6 维度全景调研（天空具身智能、天空算力、前沿企业、投资生态、政策对比、关键技术）
+- **入口**: `SKILL.md`（仓库根；同时同步至 `~/.claude/skills/space-ai-research/SKILL.md`）
+- **项目级覆盖**: `.claude/skills/space-ai-research.md`
+- **触发条件**: 用户请求太空 AI、轨道算力、卫星智能、太空数据中心、SpaceX 投资等相关调研
+- **功能**: 8 维度全景调研（具身智能 / 天空算力 / 企业 / 投资 / 政策 / 技术 / 卡点 / 经济性）
+- **方法论**: 第一性原理推导优先 + 三层信息质量分级（🟢🟡🟠）+ 数据源 P0–P7 优先级
 - **工具**: WebSearch、WebFetch
 
 ## 使用方法

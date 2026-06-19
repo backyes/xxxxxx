@@ -19,15 +19,17 @@
 
 ```
 space_ai_skills/
-├── CLAUDE.md                     # Claude Code 项目配置
-├── README.md                     # 本文件
+├── SKILL.md                              # ⭐ skill 定义入口（方法论 + 执行流程 + 数据源优先级）
+├── CLAUDE.md                             # 项目配置
+├── README.md                             # 本文件
 ├── .claude/skills/
-│   └── space-ai-research.md      # 天空AI市场调研 Skill
+│   └── space-ai-research.md              # 项目级 skill 入口（指向根 SKILL.md）
 ├── prompts/
-│   └── research-prompt.md        # 核心调研 Prompt（6维度详细拆解）
+│   └── research-prompt.md                # 8 维度详细子问题 + 搜索词库
+├── templates/
+│   └── research_report_template.md       # 报告固定格式
 ├── reports/
-│   ├── round-1-report.md         # 第一轮调研报告
-│   └── round-2-report.md         # 第二轮调研报告
+│   ├── round-1-report.md … round-4-report.md   # R1–R4 历史调研（金标准参考）
 └── .gitignore
 ```
 
