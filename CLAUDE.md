@@ -8,7 +8,7 @@
 ## 项目结构
 
 ```
-space_ai/
+space_ai_skills/
 ├── CLAUDE.md                     # 本文件
 ├── README.md                     # 项目说明
 ├── .claude/skills/
@@ -54,5 +54,5 @@ space_ai/
 
 ## Git 仓库
 
-- Remote: https://github.com/backyes/space_ai.git
+- Remote: https://github.com/backyes/space_ai_skills.git
 - Branch: main

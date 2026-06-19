@@ -1,4 +1,4 @@
-# Space AI — 天空具身智能与天空算力市场调研
+# Space AI Skills — 天空具身智能与天空算力市场调研
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -18,7 +18,7 @@
 ## 项目结构
 
 ```
-space_ai/
+space_ai_skills/
 ├── CLAUDE.md                     # Claude Code 项目配置
 ├── README.md                     # 本文件
 ├── .claude/skills/
@@ -41,7 +41,7 @@ space_ai/
 
 ```bash
 # 在项目目录下启动 Claude Code
-cd space_ai
+cd space_ai_skills
 claude
 ```
 
